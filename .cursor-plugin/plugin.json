@@ -10,6 +10,7 @@
   "homepage": "https://github.com/ericzakariasson/ralph-loop-plugin",
   "repository": "https://github.com/ericzakariasson/ralph-loop-plugin",
   "license": "MIT",
+  "logo": "assets/avatar.png",
   "keywords": [
     "ralph",
     "loop",
